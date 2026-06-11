@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcgwaterbilling"
+version = "0.1.0"
+description = "Water Billing System for Municipal Corporation Gurugram (MCG)"
+readme = "README.md"
+requires-python = ">=3.8"
+
+authors = [
+{ name = "Akash Jha" }
+]
+
+keywords = [
+"water-billing",
+"mcg",
+"gurugram",
+"utilities",
+"billing",
+"water-management"
+]
+
+classifiers = [
+"Development Status :: 3 - Alpha",
+"Intended Audience :: Developers",
+"Intended Audience :: Financial and Insurance Industry",
+"Programming Language :: Python :: 3",
+"Programming Language :: Python :: 3.8",
+"Programming Language :: Python :: 3.9",
+"Programming Language :: Python :: 3.10",
+"Programming Language :: Python :: 3.11",
+"License :: OSI Approved :: MIT License",
+"Operating System :: OS Independent",
+]
+
+dependencies = [
+"pandas>=2.0.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/iamakashjha/mcgwaterbilling"
+Repository = "https://github.com/iamakashjha/mcgwaterbilling"
+Issues = "https://github.com/iamakashjha/mcgwaterbilling/issues"
+
+[tool.setuptools.packages.find]
+include = ["mcgwaterbilling*"]
+
